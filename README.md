@@ -31,7 +31,7 @@ After installing, start each app from its desktop icon.
 
 ## A. Pumped Storage Site Analysis (PSHSite)
 
-![Pumped storage analysis screen](docs/pumped-storage.png)
+<img width="1400" height="851" alt="image" src="https://github.com/user-attachments/assets/ac807f7a-9acc-44a1-9338-dc3ed6aa3330" />
 
 ### How it works
 1. **Load terrain.** Open DEM tiles (`.img`) from the National Geographic Information Institute. Several tiles are merged automatically.
@@ -68,14 +68,14 @@ After installing, start each app from its desktop icon.
 
 ## B. Offshore Wind Site Analysis (WindSiting)
 
-![Site evaluation screen](docs/site-evaluation.jpg)
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/99e13e40-81b0-435f-8f60-7efa05986bfa" />
 
 ### 1. Nationwide screening
 - **Grid:** Korean waters (territorial sea, internal waters and EEZ) are divided into **10,851 cells of 5 km**.
 - **Scoring:** every cell is scored automatically and shown as a colour map and a ranked list (CSV export).
 - **Next step:** click a cell to open it in site-evaluation mode.
 
-![Nationwide screening](docs/nationwide-screening.jpg)
+<img width="830" height="760" alt="image" src="https://github.com/user-attachments/assets/c0e5da9a-c940-42f9-978f-4776963927eb" />
 
 ### 2. Site evaluation
 Define a site by drawing a polygon, entering corner coordinates or loading a turbine layout file. The app checks it in two stages:
