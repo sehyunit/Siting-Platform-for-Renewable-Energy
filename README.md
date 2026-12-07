@@ -4,7 +4,7 @@
 
 | Tool | What it does |
 |---|---|
-| **A. PSHSite v2.4**: Pumped Storage Site Analysis | Draw upper and lower reservoirs on terrain data. Get storage volume, head and installed capacity, and check the key siting requirements. |
+| **A. PSHSite v2.4.2**: Pumped Storage Site Analysis | Draw upper and lower reservoirs on terrain data. Get storage volume, head and installed capacity, and check the key siting requirements. |
 | **B. WindSiting v2.0**: Offshore Wind Site Analysis | Screen all Korean waters on a 5 km grid. For a chosen site, get exclusion checks, a 100-point score, a grid connection and annual energy production. |
 
 Both tools follow the same workflow, **input → calculation → assessment → report**. Both install from a single `.exe` file, with no Python or commercial GIS required.
@@ -19,7 +19,7 @@ Both tools follow the same workflow, **input → calculation → assessment → 
 
 | | A. Pumped storage | B. Offshore wind |
 |---|---|---|
-| Installer | `PSHSite_Setup_2.4.exe` | `WindSiting_Setup_2.0.exe` |
+| Installer | `PSHSite_Setup_2.4.2exe` | `WindSiting_Setup_2.0.exe` |
 | OS | Windows 10 / 11, 64-bit | Windows 10 / 11, 64-bit |
 | Python | Not required | Not required |
 
