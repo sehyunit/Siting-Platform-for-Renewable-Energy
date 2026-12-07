@@ -19,7 +19,7 @@ Both tools follow the same workflow, **input → calculation → assessment → 
 
 | | A. Pumped storage | B. Offshore wind |
 |---|---|---|
-| Installer | `PSHSite_Setup_2.4.exe` | `WindSiting_Setup_2.0.exe` (about 1.25 GB) |
+| Installer | `PSHSite_Setup_2.4.exe` | `WindSiting_Setup_2.0.exe` |
 | OS | Windows 10 / 11, 64-bit | Windows 10 / 11, 64-bit |
 | Python | Not required | Not required |
 
